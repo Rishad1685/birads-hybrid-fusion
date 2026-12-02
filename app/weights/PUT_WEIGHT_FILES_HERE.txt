@@ -1,0 +1,5 @@
+Copy these 4 files (downloaded from Kaggle /kaggle/working/app_weights/) into this folder:
+  m1_final.pt
+  m3s2_final.pt
+  b0_final.pt
+  stage1_prompts_vindr5.pt

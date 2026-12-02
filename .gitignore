@@ -1,0 +1,22 @@
+# secrets - never upload
+secrets.toml
+.env
+# model weights (too large for GitHub; share via Releases / Hugging Face if allowed)
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+# medical images (VinDr-Mammo licence: do not redistribute)
+*.png
+*.jpg
+*.jpeg
+*.dcm
+*.dicom
+*.npz
+demo_cases/
+BIRADS_demo_cases/
+# environments, caches, logs
+.venv*/
+__pycache__/
+*_log.txt
+check_log.txt

@@ -1,0 +1,12 @@
+# Install PyTorch (CPU) first - see README step 3 - then: pip install -r requirements.txt
+streamlit==1.68.0
+transformers==4.57.1
+timm>=1.0
+huggingface_hub>=0.30
+safetensors
+opencv-python-headless
+pillow
+numpy
+pandas==2.3.3
+altair
+pydicom
